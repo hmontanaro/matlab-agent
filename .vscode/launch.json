@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run MATLAB Script",
+            "type": "PowerShell",
+            "request": "launch",
+            "script": "matlab -batch \"run('${fileBasenameNoExtension}')\"",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Run Current MATLAB File",
+            "type": "PowerShell",
+            "request": "launch", 
+            "script": "matlab -batch \"${fileBasenameNoExtension}\"",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

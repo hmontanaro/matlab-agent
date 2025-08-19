@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "mathworks.language-matlab",
+        "ms-vscode.vscode-json",
+        "ms-vscode.powershell",
+        "ms-vscode.vscode-terminal-tabs"
+    ]
+}
