@@ -2,6 +2,10 @@
 
 This project demonstrates MATLAB development with Visual Studio Code integration for compatibility with GitHub Copilot and agents.
 
+The intent of this tool is to show you a VSCode workflow that is compatible with MATLAB. Thus, the included `.m` files are used purely to have a self-contained demo and show compatibility with the different Matlab functions. Integration is achieved entirely via the `.vscode` folder. 
+
+To allow for VSCode integration into an existing MATLAB project then simply copy the `.vscode` folder into your MATLAB project directory and open your project's root directory with VSCode. Make sure to install the recommended extensions. 
+
 ## Project Files
 - `main.m` - Animated bouncing balls physics simulation
 - `test_setup.m` - Setup verification and testing  
